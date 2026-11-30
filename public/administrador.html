@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Administrador - Amo Mi Universo</title>
+    <link rel="icon" href="imagenes/logo_final_2.jpg" type="image/jpg">
+    <link rel="stylesheet" href="estilos.css">
+    <script src="script.js" defer></script>
+</head>
+<body class="admin">
+    <header>
+        <img src="imagenes/logo_final_2.jpg" alt="Logo de Amo Mi Universo">
+        <div class="titulo">
+            <h1>Administrador</h1>
+            <p>Amo Mi Universo · panel de productos</p>
+        </div>
+    </header>
+
+    <nav>
+        <a href="index.html">← Ver el sitio</a>
+    </nav>
+
+    <main>
+        <p id="mensaje" role="status"></p>
+
+        <section class="caja">
+            <h2>Agregar producto</h2>
+            <div class="formulario">
+                <label for="nuevaDescripcion">Descripción</label>
+                <input id="nuevaDescripcion" type="text" maxlength="100" placeholder="Ej: Eau de toilette 50ml">
+
+                <label for="nuevaCategoria">Categoría</label>
+                <select id="nuevaCategoria"></select>
+
+                <label for="nuevoPrecio">Precio</label>
+                <input id="nuevoPrecio" type="number" min="0" step="0.01" placeholder="Ej: 24999">
+
+                <label for="nuevoTalle">Talle (opcional)</label>
+                <input id="nuevoTalle" type="text" maxlength="30" placeholder="Ej: M, 38, Único">
+
+                <label for="nuevasMedidas">Medidas (opcional)</label>
+                <input id="nuevasMedidas" type="text" maxlength="50" placeholder="Ej: 30 x 20 cm">
+
+                <label for="nuevaImagen">Imagen</label>
+                <input id="nuevaImagen" type="file" accept="image/png, image/jpeg, image/webp, image/gif">
+                <small>Elegí una foto de tu computadora (máximo 5 MB). Se guarda sola en la carpeta “imagenes”.</small>
+                <img id="vistaPrevia" class="vista-previa oculto" alt="Vista previa de la imagen elegida">
+
+                <button type="button" id="btnAgregar">Agregar producto</button>
+            </div>
+        </section>
+
+        <section class="caja">
+            <h2>Agregar categoría</h2>
+            <div class="formulario fila">
+                <input id="nuevaCategoriaNombre" type="text" maxlength="30" placeholder="Ej: Aromatizantes">
+                <button type="button" id="btnAgregarCategoria">Agregar categoría</button>
+            </div>
+        </section>
+
+        <section class="caja">
+            <h2>Productos cargados</h2>
+            <div class="tabla-contenedor">
+                <table id="tablaProductos">
+                    <thead>
+                        <tr>
+                            <th>Imagen</th>
+                            <th>Descripción</th>
+                            <th>Categoría</th>
+                            <th>Talle</th>
+                            <th>Medidas</th>
+                            <th>Precio</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody id="cuerpoTabla"></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Panel privado de Amo Mi Universo</p>
+    </footer>
+</body>
+</html>
